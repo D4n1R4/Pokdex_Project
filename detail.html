@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Optional: gleiche Navbar wie auf index -->
+  <nav class="navbar">
+        <div class="logo">
+            <img src="images/pokedex.png" alt="Pokedex Logo">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Berries</a></li>
+            <li><a href="#">Pokeballs/Items</a></li>
+            <li><a href="#">TMs</a></li>
+        </ul>
+    </nav>
+
+  <main class="detail-page">
+    <a class="detail-back" href="index.html">← Zurück</a>
+
+<!-- HERO -->
+<section class="detail-hero" id="detailHero">
+  <div class="detail-hero__img">
+    <img id="pokemonImage" alt="Pokémon Bild" />
+  </div>
+
+  <!-- NEU: wrapper der rechts in 2 Spalten teilt -->
+  <div class="detail-hero__content">
+    <!-- links: Name, Types, Facts untereinander -->
+    <div class="detail-hero__info">
+      <div class="detail-title-row">
+        <h1 id="pokemonName">Loading…</h1>
+        <span class="detail-id" id="pokemonId"></span>
+      </div>
+
+      <div class="detail-types" id="pokemonTypes"></div>
+
+      <div class="detail-facts">
+        <div class="fact">
+          <div class="fact-label">Height</div>
+          <div class="fact-value" id="pokemonHeight">–</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Weight</div>
+          <div class="fact-value" id="pokemonWeight">–</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Abilities</div>
+          <div class="fact-value" id="pokemonAbilities">–</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEU: Stats rechts im Hero -->
+    <div class="detail-card stats-card">
+      <h2 class="detail-card__title">Base Stats</h2>
+      <div class="stats" id="pokemonStats"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GRID -->
+<section class="detail-grid">
+  <!-- Moves -->
+  <div class="detail-card">
+    <h2 class="detail-card__title">LevelUp Moves</h2>
+    <ul class="moves" id="pokemonMoves"></ul>
+  </div>
+
+  <!-- TM Moves -->
+  <div class="detail-card">
+    <h2 class="detail-card__title">TM Moves</h2>
+    <ul class="moves" id="pokemonTMMoves"></ul>
+  </div>
+
+  <!-- Sprites -->
+  <div class="detail-card">
+    <h2 class="detail-card__title">Sprites</h2>
+    <div class="sprites" id="pokemonSprites"></div>
+  </div>
+</section>
+
+  </main>
+
+  <script src="detail.js"></script>
+  
+  <script src="footer.js"></script>
+
+</body>
+</html>
